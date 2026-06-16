@@ -1,0 +1,74 @@
+body{
+   margin: 0;
+   text-align: center;
+   padding:0;
+   background-color: blue;
+   width: 500px;
+   height: 500px;
+   background-image: url(Basketball.png);
+   background-repeat: no-repeat;
+   background-position-x: 200px;
+   background-position-y:100px ;
+   background-size: 100px;
+  
+   
+}
+.all{
+    align-items: center;
+    justify-content: center;
+    border: 5px solid black;
+    
+    padding: 20px;
+    border-radius: 30px;
+
+
+}
+
+
+.home-teamsb{
+   
+    width: 120px;
+    background: black;
+    color: red;
+    font-size: 90px;
+    margin: 20px;
+   
+
+}
+.container{
+   
+    display: flex;
+    justify-content: space-around;
+    
+   
+}
+button{
+    background: none;
+    border-radius: 5px ;
+    border: 2px solid white;
+    color: white;
+}
+.away-teamsb{
+   
+    width: 120px;
+    background: black;
+    color: red;
+    font-size: 90px;
+    margin: 20px;
+   
+
+}
+#rest-score{
+    font-size: 20px;
+    text-align: center;
+    width: 70px;
+    padding: 5px;
+    font-weight: bold;
+}
+#rest-score:hover{
+     font-size: 30px;
+      width: 100px;
+      animation-duration: 2ms;
+
+    background-color: brown;
+}

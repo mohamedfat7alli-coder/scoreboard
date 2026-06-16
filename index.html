@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="all">
+      <div class="container">
+        <div class="home-team">
+          <h1 style="color: white">HOME</h1>
+          <h1 class="home-teamsb" id="Home-score">0</h1>
+          <button class="btn" id="btn-1h" onclick="pointhome()">+1</button>
+          <button class="btn" id="btn-2h" onclick="towpointhome()">+2</button>
+          <button class="btn" id="btn-3h" onclick="threepointhome()">+3</button>
+        </div>
+        <div class="away-team">
+          <h1 style="color: white">AWAY</h1>
+          <h1 class="away-teamsb" id="away-score">0</h1>
+          <button class="btn" id="btn-1a" onclick="pointAway()">+1</button>
+          <button class="btn" id="btn-2a" onclick="towpointAway()">+2</button>
+          <button class="btn" id="btn-3a" onclick="threepointAway()">+3</button>
+        </div>
+      </div>
+
+      <div class="rest">
+        <button id="rest-score" onclick="resetscore()">reset</button>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
